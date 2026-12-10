@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jared Harper | IT Director</title>
-<meta name="description" content="Jared Harper, Jared Harper, Scottsdale, Arizona. I turn operations teams' manual work into automations, small internal apps, and reporting.">
+<title>Jared Harper | Automation, Internal Apps, and Reporting</title>
+<meta name="description" content="Jared Harper, Scottsdale, AZ. I automate the work, build the tools, and report the results for operations teams using GoHighLevel, Zapier, and Follow Up Boss. Free 20-minute call to start.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -320,6 +320,24 @@
     .btn { flex: 1 1 auto; justify-content: center; }
     .mini { padding: 20px; }
   }
+
+  /* How it works + reply promise */
+  .hiw { list-style: none; counter-reset: h; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 860px; text-align: left; }
+  .hiw li { counter-increment: h; padding: 14px 16px; border-radius: 14px; background: color-mix(in srgb, var(--bg) 7%, transparent); border: 1px solid color-mix(in srgb, var(--bg) 14%, transparent); }
+  .hiw li::before { content: counter(h); display: grid; place-items: center; width: 26px; height: 26px; margin-bottom: 10px; border-radius: 50%; font-size: 13px; font-weight: 800; color: #fff; background: linear-gradient(135deg, #8b5cf6, #4f46e5); }
+  .hiw li:nth-child(1)::before { background: linear-gradient(135deg, #ff8a1f, #f43f5e); }
+  .hiw li:nth-child(3)::before { background: linear-gradient(135deg, #10b981, #0ea5e9); }
+  .hiw li:nth-child(4)::before { background: linear-gradient(135deg, #0ea5e9, #2457c5); }
+  .hiw b { display: block; color: var(--bg); font-size: 15px; line-height: 1.3; }
+  .hiw span { display: block; margin-top: 3px; font-size: 13.5px; line-height: 1.4; color: color-mix(in srgb, var(--bg) 65%, var(--ink)); }
+  .contact .reply { font-size: 14.5px; font-weight: 600; color: color-mix(in srgb, var(--bg) 85%, var(--ink)); }
+  @media (max-width: 760px) { .hiw { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .hiw { grid-template-columns: 1fr; gap: 8px; } .hiw li { display: grid; grid-template-columns: 26px 1fr; column-gap: 12px; padding: 10px 14px; } .hiw li::before { grid-row: span 2; margin: 2px 0 0; } .hiw span { margin-top: 1px; } }
+  .q-thanks { text-align: center; padding: 12px 4px 4px; }
+  .q-thanks h4 { margin: 14px 0 6px; font-size: 20px; }
+  .q-thanks p { margin: 0 auto; max-width: 420px; color: var(--muted); }
+  .q-check { width: 56px; height: 56px; margin: 0 auto; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, #10b981, #0ea5e9); box-shadow: 0 10px 24px -8px rgba(16,185,129,.6); }
+  .q-check svg { width: 28px; height: 28px; }
 
   /* Intake questionnaire */
   [hidden] { display: none !important; }
@@ -762,6 +780,40 @@
   .pgrid .xpill .bmark { box-shadow: 0 5px 14px -4px color-mix(in srgb, var(--c1) 70%, transparent), 0 0 0 1px var(--line); }
   @media (prefers-color-scheme: dark) { .pgrid .xpill::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.12), transparent); } }
   @media (prefers-reduced-motion: reduce) { .pgrid .xpill, .pgrid .xpill::after { transition: none; } .pgrid .xpill:hover { transform: none; } }
+
+  /* Project color coding (matches service cards) */
+  .pc[data-c="auto"] { --c1: #ff8a1f; --c2: #f43f5e; }
+  .pc[data-c="apps"] { --c1: #8b5cf6; --c2: #4f46e5; }
+  .pc[data-c="dash"] { --c1: #10b981; --c2: #0ea5e9; }
+  .pc { position: relative; overflow: hidden; border-color: color-mix(in srgb, var(--c1) 22%, var(--line)); }
+  .pc::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--c1), var(--c2)); }
+  .pc .tag { background: color-mix(in srgb, var(--c1) 13%, transparent); color: color-mix(in srgb, var(--c2) 75%, var(--ink)); }
+  .pc .flag { color: color-mix(in srgb, var(--c2) 75%, var(--ink)); }
+  .pc .stat { background: linear-gradient(120deg, color-mix(in srgb, var(--c1) 14%, transparent), color-mix(in srgb, var(--c2) 10%, transparent)); color: color-mix(in srgb, var(--c2) 70%, var(--ink)); }
+  .pc .stat b { background: linear-gradient(120deg, var(--c1), var(--c2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .pc .pq { border-left-color: var(--c1); }
+  .pc:hover { box-shadow: 0 18px 40px -18px color-mix(in srgb, var(--c1) 55%, transparent); }
+  /* Spacing */
+  #work { padding-bottom: 40px; }
+  #experience { padding-top: 48px; }
+  /* Acquisition note */
+  .acq-note { margin: -4px 0 14px; font-size: 13.5px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .acq-note::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--b); flex: none; }
+  /* Nav CTA */
+  .links { align-items: center; }
+  .nav-cta { font: 700 14px/1 Inter, system-ui, sans-serif; color: var(--bg); background: var(--ink); border: 0; border-radius: 99px; padding: 10px 16px; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease; }
+  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 6px 16px -6px rgba(18,23,34,.45); }
+  .nav-cta:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  @media (max-width: 600px) { .links { gap: 16px; } .nav-cta { padding: 9px 14px; font-size: 13.5px; } }
+  /* Footer */
+  footer.site-foot { text-align: left; border-top: 1px solid var(--line); padding: 32px 0 40px; margin-top: 24px; }
+  .site-foot .wrap { display: grid; grid-template-columns: 1fr auto; gap: 12px 24px; align-items: center; }
+  .sf-brand b { display: block; color: var(--ink); font-size: 15px; }
+  .sf-brand span { font-size: 13.5px; }
+  .sf-links { display: flex; gap: 20px; font-size: 14px; font-weight: 600; }
+  .sf-links a { color: var(--ink-2); }
+  .sf-copy { grid-column: 1 / -1; margin: 8px 0 0; font-size: 13px; }
+  @media (max-width: 600px) { .site-foot .wrap { grid-template-columns: 1fr; } .sf-links { flex-wrap: wrap; } footer.site-foot { padding-bottom: 96px; } }
 </style>
 </head>
 <body>
@@ -773,7 +825,8 @@
       <a class="hide-sm" href="#help">Services</a>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
+      <a class="hide-sm" href="#contact">Contact</a>
+      <button type="button" class="nav-cta" data-open-intake>Let's talk</button>
     </div>
   </div>
 </nav>
@@ -925,9 +978,8 @@
   </div>
 </section>
 
-<div class="bridge" aria-hidden="true"><span></span><b>Here's what I've done</b><span></span></div>
 
-<section id="work" style="padding-top:40px">
+<section id="work">
   <div class="wrap">
     <div class="sec-head">
       <p class="label">What I've done</p>
@@ -944,7 +996,7 @@
     <p class="tab-intro">Internal tools our operations team uses to onboard agents, process leads, and hold the team accountable to results.</p>
 
     <!-- FEATURED: Tech onboarding -->
-    <article class="featured reveal">
+    <article data-c="apps" class="pc featured reveal">
       <div>
         <p class="flag"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6L12 2Z"/></svg>Featured project</p>
         <span class="tag">Operations &middot; Onboarding</span>
@@ -990,7 +1042,7 @@
       <figure class="pq"><blockquote>&ldquo;We needed to scale quickly, and onboarding was our bottleneck. Jared audited our process and automated several steps, cutting setup for each new agent from 20 minutes to 4.&rdquo;</blockquote><figcaption>Lauren, Director of Onboarding</figcaption></figure>
       </article>
 
-      <article class="featured row reveal">
+      <article data-c="dash" class="pc featured row reveal">
         <div>
         <span class="tag">Reporting &middot; Dashboard</span>
         <h3>Lead-to-close reporting with agent KPIs</h3>
@@ -1025,7 +1077,7 @@
         </div>
         </div>
       </article>
-      <article class="featured row reveal">
+      <article data-c="auto" class="pc featured row reveal">
         <div>
         <span class="tag">Operations &middot; Lead processing</span>
         <h3>Partner lead import: from a messy chain to one upload</h3>
@@ -1118,7 +1170,7 @@
       <div class="cos">
         <div class="co" style="--b:#B40101">
           <div class="co-head"><span class="bmark logo" aria-hidden="true"><img src="kw.png" alt="" width="64" height="64"></span><div><h4>Keller Williams</h4><p class="meta">JMG Branch &middot; Scottsdale, AZ</p></div></div>
-          <p class="acq"><b>Acquisition:</b> Keller Williams acquired The Jason Mitchell Group in November 2026. Same team, same work, new parent company.</p>
+          <p class="acq-note">Acquired The Jason Mitchell Group in November 2026</p>
           <div class="job">
             <h5>Technology Director, JMG Branch</h5>
             <p class="meta">Nov 2026 to present</p>
@@ -1202,9 +1254,16 @@
       <img src="images/jared-headshot.jpg" alt="">
       <div>
         <h2>Let's fix a workflow</h2>
-        <p>I take on a small number of side projects: automations, internal apps, and reporting for operations teams.</p>
-        <p class="addr">Or email me directly: <span>jared.harper16@gmail.com</span></p>
+        <p>Open to 10 to 15 hours a week of project work: automations, internal apps, and reporting for operations teams.</p>
       </div>
+      <ol class="hiw">
+        <li><b>Tell me about it</b><span>A two-minute questionnaire</span></li>
+        <li><b>Free 20-minute call</b><span>We walk through the process together</span></li>
+        <li><b>Fixed quote</b><span>You know the cost before I start</span></li>
+        <li><b>Build and hand off</b><span>Documented so your team can run it</span></li>
+      </ol>
+      <p class="reply">You'll hear from me within 24 hours. If I can't help, I'll tell you why.</p>
+      <p class="addr">Or email me directly: <span>jared.harper16@gmail.com</span></p>
       <div class="cta">
         <button type="button" class="btn primary" data-open-intake>Tell me about your workflow</button>
         <a class="btn li" href="https://www.linkedin.com/in/jared-harper-0b05ba225/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></svg>LinkedIn</a>
@@ -1218,7 +1277,7 @@
     <button type="button" class="x" data-close aria-label="Close">&times;</button>
     <header>
       <h3 class="serif" id="intake-title">Tell me about your workflow</h3>
-      <p id="intake-sub">Three quick steps. Your answers become an email to me, ready to send.</p>
+      <p id="intake-sub">Three quick steps. Your answers come straight to me.</p>
       <div class="progress" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
     </header>
     <div class="body">
@@ -1273,9 +1332,17 @@
         <label class="f">Anything else? <small>Other systems, deadlines, or what a win looks like</small><input type="text" id="q-other"></label>
       </div>
       <div class="step" data-step="4" hidden>
-        <p style="margin:0">Here's your email. Open it in your email app to send it, or copy it and email <b>jared.harper16@gmail.com</b> yourself.</p>
-        <pre id="q-preview"></pre>
-        <p class="err" id="q-copied" hidden style="color:var(--accent)">Copied.</p>
+        <div class="q-thanks" id="q-thanks">
+          <div class="q-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h4>Thanks!</h4>
+          <p>You'll hear from me within 24 hours.</p>
+          <button type="button" class="btn primary" id="q-done" style="margin-top:18px">Done</button>
+        </div>
+        <div id="q-fallback" hidden>
+          <p style="margin:0 0 12px">That didn't send on my end. Open it in your email app, or copy it and email <b>jared.harper16@gmail.com</b> yourself.</p>
+          <pre id="q-preview"></pre>
+          <p class="err" id="q-copied" hidden style="color:var(--accent)">Copied.</p>
+        </div>
       </div>
       <p class="err" id="q-err" hidden></p>
     </div>
@@ -1294,7 +1361,16 @@
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
   <span>Tell me about your workflow</span>
 </button>
-<footer>&copy; 2026 Jared Harper</footer>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="sf-brand"><b>Jared Harper</b><span>Automation, internal apps, and reporting &middot; Scottsdale, AZ</span></div>
+    <div class="sf-links">
+      <a href="mailto:jared.harper16@gmail.com">jared.harper16@gmail.com</a>
+      <a href="https://www.linkedin.com/in/jared-harper-0b05ba225/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="sf-copy">&copy; 2026 Jared Harper</p>
+  </div>
+</footer>
 
 <script>
   (function () {
@@ -1321,6 +1397,9 @@
 <script>
   (function () {
     var TO = 'jared.harper16@gmail.com';
+    // Web3Forms access key (free, from web3forms.com). Submissions are emailed to the address it was created with.
+    var FORM_KEY = '30808483-1e2c-470d-80ad-c82fd56b1b8a';
+    var sending = false, lastSubject = '', lastBody = '';
     var dlg = document.getElementById('intake'), form = document.getElementById('intake-form');
     var step = 1, last = 4;
     var $ = function (id) { return document.getElementById(id); };
@@ -1331,9 +1410,11 @@
       form.querySelectorAll('.progress span').forEach(function (b, i) { b.classList.toggle('on', i < n); });
       $('q-back').hidden = n === 1;
       $('q-next').hidden = n === last;
-      $('q-next').textContent = n === 3 ? 'Create my email' : 'Next';
-      $('q-send').hidden = $('q-copy').hidden = n !== last;
-      $('intake-sub').textContent = n === last ? 'Review it, then send.' : 'Step ' + n + ' of 3. Your answers become an email to me, ready to send.';
+      $('q-next').textContent = n === 3 ? 'Submit' : 'Next';
+      $('q-send').hidden = $('q-copy').hidden = true;
+      $('q-back').hidden = n === 1 || n === last;
+      if (n === last) { $('q-thanks').hidden = false; $('q-fallback').hidden = true; }
+      $('intake-sub').textContent = n === last ? 'All set.' : 'Step ' + n + ' of 3. Your answers come straight to me.';
       $('q-err').hidden = true; $('q-copied').hidden = true;
       var f = form.querySelector('.step[data-step="' + n + '"] input, .step[data-step="' + n + '"] textarea');
       if (f) f.focus();
@@ -1370,14 +1451,32 @@
       var subject = 'Workflow help' + (co ? ': ' + co : '');
       $('q-preview').textContent = 'To: ' + TO + '\nSubject: ' + subject + '\n\n' + body;
       $('q-send').href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      lastSubject = subject; lastBody = body;
+    }
+    function fallback() {
+      show(last);
+      $('q-thanks').hidden = true; $('q-fallback').hidden = false;
+      $('q-send').hidden = $('q-copy').hidden = false;
+      $('intake-sub').textContent = 'One more step.';
+    }
+    function send() {
+      if (!/^[0-9a-f-]{30,}$/i.test(FORM_KEY) || !window.fetch) { fallback(); return; }
+      sending = true; $('q-next').disabled = true; $('q-next').textContent = 'Sending...';
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: FORM_KEY, subject: 'Portfolio: ' + lastSubject, from_name: 'jaredharper.dev', name: $('q-name').value.trim(), email: $('q-email').value.trim(), replyto: $('q-email').value.trim(), message: lastBody })
+      }).then(function (r) { return r.json(); }).then(function (j) {
+        if (j && j.success) show(last); else fallback();
+      }).catch(fallback).then(function () { sending = false; $('q-next').disabled = false; });
     }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (!valid(step)) return;
-      if (step === 3) compose();
+      if (sending || !valid(step)) return;
+      if (step === 3) { compose(); send(); return; }
       show(step + 1);
     });
     $('q-back').addEventListener('click', function () { show(step - 1); });
+    $('q-done').addEventListener('click', function () { dlg.close(); });
     $('q-copy').addEventListener('click', function () {
       var t = $('q-preview').textContent;
       var done = function () { $('q-copied').hidden = false; };
