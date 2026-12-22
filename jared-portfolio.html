@@ -968,7 +968,7 @@
   .about { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
   .me { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 40px -28px rgba(80,30,60,.5); }
   .me-pic { height: 250px; padding-top: 10px; overflow: hidden; background: linear-gradient(180deg, #fbdfe6, #ffdcc6); }
-  .me-pic img { display: block; width: 100%; height: 292px; object-fit: contain; object-position: center top; mix-blend-mode: multiply; }
+  .me-pic img { display: block; width: 100%; height: 292px; object-fit: contain; object-position: center top; }
   .me-tx { padding: 22px 24px 24px; }
   .me-tx h3 { margin: 0 0 8px; font-size: 24px; }
   .me-tx p { margin: 0 0 10px; color: var(--ink-2); font-size: 15.5px; line-height: 1.6; } .me-tx p:last-child { margin: 0; }
@@ -984,19 +984,24 @@
   .cred-row a { font-weight: 700; }
   @media (max-width: 860px) { .about { grid-template-columns: 1fr; } .cred-row { flex-direction: column; text-align: center; } }
   @media (max-width: 480px) { .promise { grid-auto-rows: auto; gap: 10px; } .promise li { padding: 16px; gap: 14px; } .cred-row .cr { flex-wrap: wrap; justify-content: center; } }
+  /* Crisp small photos */
+  .nav-cta:has(img) { padding: 3px 18px 3px 3px; } .nav-cta img { width: 40px; height: 40px; }
+  .chat-who { grid-template-columns: 52px 1fr; column-gap: 12px; } .chat-who img { width: 52px; height: 52px; } .chat-who b { align-self: end; } .chat-who span { align-self: start; }
+  .brand i { font-style: normal; color: var(--muted); }
+  html { scroll-padding-top: 65px; }
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><span>Jared Harper</span></a>
+    <a class="brand" href="#top"><span>jaredharper<i>.dev</i></span></a>
     <div class="links">
       <a class="hide-sm" href="#help">Services</a>
       <a href="#work">Work</a>
       <a class="hide-sm" href="#about">About</a>
       <a class="hide-sm" href="#contact">Contact</a>
-      <button type="button" class="nav-cta" data-open-intake><img src="/images/jared-headshot.jpg" alt="Jared Harper" width="34" height="34">Let's talk</button>
+      <button type="button" class="nav-cta" data-open-intake><img src="/jared-face-40.webp" srcset="/jared-face-40.webp 1x, /jared-face-80.webp 2x, /jared-face-120.webp 3x" alt="Jared Harper" width="40" height="40">Let's talk</button>
     </div>
   </div>
 </nav>
@@ -1409,7 +1414,7 @@
     </div>
     <div class="about">
       <div class="me">
-        <div class="me-pic"><img src="/images/jared-headshot.jpg" alt="Jared Harper" width="641" height="677" loading="lazy"></div>
+        <div class="me-pic"><img src="/jared-photo.webp" alt="Jared Harper" width="641" height="677" loading="lazy"></div>
         <div class="me-tx">
           <h3>Hi, I'm Jared.</h3>
           <p>I'm the one who answers your message, builds the thing, and fixes it if it breaks. You won't get handed off to someone you've never met.</p>
@@ -1500,7 +1505,7 @@
 <div class="chatw" id="chatw">
   <div class="chat-bubble" id="chat-bubble" hidden>
     <button type="button" class="chat-x" id="chat-x" aria-label="Dismiss">&times;</button>
-    <div class="chat-who"><img src="/images/jared-headshot.jpg" alt=""><b>Jared</b><span>Usually replies within 24 hours</span></div>
+    <div class="chat-who"><img src="/jared-face-52.webp" srcset="/jared-face-52.webp 1x, /jared-face-120.webp 2x, /jared-face-156.webp 3x" alt="" width="52" height="52"><b>Jared</b><span>Replies within 24 hours</span></div>
     <p>Hi! Need help with an automation, an app, or your website? Tell me what you need.</p>
     <button type="button" class="chat-go" data-open-intake>Tell me what you need</button>
   </div>
