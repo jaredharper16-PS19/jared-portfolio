@@ -1,5 +1,16 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/jared-portfolio.html" }
+    {
+      "source": "/",
+      "destination": "/jared-portfolio.html"
+    },
+    {
+      "source": "/websites",
+      "destination": "/websites.html"
+    },
+    {
+      "source": "/gohighlevel-automation",
+      "destination": "/gohighlevel-automation.html"
+    }
   ]
 }
