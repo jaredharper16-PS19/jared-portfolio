@@ -11,6 +11,18 @@
     {
       "source": "/gohighlevel-automation",
       "destination": "/gohighlevel-automation.html"
+    },
+    {
+      "source": "/ai-consultant",
+      "destination": "/ai-consultant.html"
+    },
+    {
+      "source": "/follow-up-boss-consultant",
+      "destination": "/follow-up-boss-consultant.html"
+    },
+    {
+      "source": "/zapier-expert",
+      "destination": "/zapier-expert.html"
     }
   ]
 }
