@@ -989,15 +989,6 @@
   .chat-who { grid-template-columns: 52px 1fr; column-gap: 12px; } .chat-who img { width: 52px; height: 52px; } .chat-who b { align-self: end; } .chat-who span { align-self: start; }
   .brand i { font-style: normal; color: var(--muted); }
   html { scroll-padding-top: 65px; }
-  /* Roblox card */
-  .rbx { --c1: #f59e0b; --c2: #ef4444; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-top: 28px; padding: 28px; border-radius: 20px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--c1) 40%, var(--line)); color: var(--ink); text-decoration: none; }
-  .rbx:hover { text-decoration: none; box-shadow: 0 18px 40px -18px color-mix(in srgb, var(--c1) 60%, transparent); }
-  .rbx:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-  .rbx img { display: block; width: 100%; height: auto; border-radius: 14px; }
-  .rbx-t { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; } .rbx-t b { font: 800 24px/1.2 'Plus Jakarta Sans', Inter, system-ui, sans-serif; font-variant-ligatures: no-common-ligatures; }
-  .rbx-t > span:not(.tag) { color: var(--ink-2); } .rbx-t em { font-style: normal; font-weight: 700; color: var(--accent); }
-  @media (max-width: 760px) { .rbx { grid-template-columns: 1fr; gap: 20px; padding: 20px; } }
-
   /* AI strip and links to the service pages */
   .ai-strip { --c1: #8b5cf6; --c2: #06b6d4; display: flex; align-items: center; gap: 16px; margin-top: 16px; padding: 18px 20px; border-radius: 16px; color: var(--ink); text-decoration: none;
     background: linear-gradient(100deg, color-mix(in srgb, var(--c1) 16%, var(--surface)), color-mix(in srgb, var(--c2) 14%, var(--surface))); border: 1px solid color-mix(in srgb, var(--c1) 45%, var(--line)); transition: transform .2s, box-shadow .2s; }
@@ -1403,7 +1394,7 @@
     </div>
 
     <div class="panel" id="panel-personal" role="tabpanel" aria-labelledby="tab-personal" hidden>
-    <p class="tab-intro">Outside of work I build for the things I love: my racquetball crew, my music, and games. Same skills, just more fun.</p>
+    <p class="tab-intro">Outside of work I build for the things I love: my racquetball crew and my music. Same skills, just more fun.</p>
     <div class="duo">
       <article class="card reveal">
         <div class="phone"><div class="view vid-view"><video class="app-vid" src="got-next-demo.mp4" poster="got-next-poster.jpg" muted loop playsinline preload="none" aria-label="Got Next app demo: RSVP, recent games, season awards and rivals"></video></div></div>
@@ -1430,10 +1421,6 @@
         <div class="chips"><span>Spotify API</span><span>Vercel</span><span>Vercel Blob</span><span>PWA</span></div>
       </article>
     </div>
-    <a class="rbx reveal" href="/roblox-games">
-      <img src="roblox-hatch-title.webp" alt="Hatch a Shiny Egg title art: a blue shark bursting out of a golden egg with a volcano erupting behind it" width="768" height="432" loading="lazy">
-      <span class="rbx-t"><span class="tag">Roblox &middot; Game</span><b>Hatch a Shiny Egg: my first Roblox game</b><span>Hatch animals, raise them on an island, and keep the volcano from ruining your day.</span><em>See my Roblox games &rarr;</em></span>
-    </a>
     </div>
   </div>
 </section>
