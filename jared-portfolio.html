@@ -989,6 +989,19 @@
   .chat-who { grid-template-columns: 52px 1fr; column-gap: 12px; } .chat-who img { width: 52px; height: 52px; } .chat-who b { align-self: end; } .chat-who span { align-self: start; }
   .brand i { font-style: normal; color: var(--muted); }
   html { scroll-padding-top: 65px; }
+  /* AI demos */
+  .aid { padding: 16px; min-height: 330px; background: var(--bg); }
+  .aid .s { transition: opacity .35s, transform .35s; } .aid.anim .s:not(.on) { opacity: 0; transform: translateY(8px); }
+  .aid .mail { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 10px; align-items: center; padding: 11px 13px; margin: 0 0 9px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-size: 14.5px; line-height: 1.4; color: var(--ink); }
+  .aid .mail small { display: block; font-size: 13px; color: var(--muted); }
+  .aid .to { padding: 5px 11px; border-radius: 99px; font-size: 13px; font-weight: 700; color: #fff; background: var(--k); transition: opacity .35s, transform .35s; } .aid.anim .mail:not(.on) .to { opacity: 0; transform: translateX(-14px); } .aid.anim .mail.on { border-color: var(--k); }
+  .aid .b { max-width: 84%; width: fit-content; padding: 9px 13px; margin: 0 0 9px; border-radius: 15px 15px 15px 4px; font-size: 14.5px; line-height: 1.45; background: var(--surface); border: 1px solid var(--line); color: var(--ink); } .aid .b.me { margin-left: auto; border-radius: 15px 15px 4px 15px; background: #2457c5; border-color: #2457c5; color: #fff; }
+  .aid .ok { padding: 10px 13px; border-radius: 12px; font-size: 14px; font-weight: 600; color: var(--ink); background: color-mix(in srgb, #10b981 16%, var(--surface)); }
+  .aid .ans { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-size: 14.5px; color: var(--ink); } .aid .ans > span { display: block; padding: 10px 13px; } .aid .ans div { display: flex; justify-content: space-between; gap: 10px; padding: 9px 13px; border-top: 1px solid var(--line); }
+  .aid .lk { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .aid .s, .aid .to { transition: none; } }
+
+  .pc[data-c="ai"] { --c1: #8b5cf6; --c2: #06b6d4; } #ai-email { scroll-margin-top: 80px; } .contact .from { font-size: 17px; font-weight: 700; color: var(--bg); }
   /* AI strip and links to the service pages */
   .ai-strip { --c1: #8b5cf6; --c2: #06b6d4; display: flex; align-items: center; gap: 16px; margin-top: 16px; padding: 18px 20px; border-radius: 16px; color: var(--ink); text-decoration: none;
     background: linear-gradient(100deg, color-mix(in srgb, var(--c1) 16%, var(--surface)), color-mix(in srgb, var(--c2) 14%, var(--surface))); border: 1px solid color-mix(in srgb, var(--c1) 45%, var(--line)); transition: transform .2s, box-shadow .2s; }
@@ -1235,7 +1248,7 @@
     </div>
 
     <div class="panel" id="panel-pro" role="tabpanel" aria-labelledby="tab-pro">
-    <p class="tab-intro">Internal tools our operations team uses to onboard agents, process leads, and hold the team accountable to results.</p>
+    <p class="tab-intro">Internal tools our operations team uses to onboard agents, sort email, process leads, and hold the team accountable to results.</p>
 
     <!-- FEATURED: Tech onboarding -->
     <article data-c="apps" class="pc featured reveal">
@@ -1285,6 +1298,22 @@
       <figure class="pq"><blockquote>&ldquo;We needed to scale quickly, and onboarding was our bottleneck. Jared audited our process and automated several steps, cutting setup for each new agent from 20 minutes to 4.&rdquo;</blockquote><figcaption>Lauren, Director of Onboarding</figcaption></figure>
       </article>
 
+      <article data-c="ai" id="ai-email" class="pc featured row reveal">
+        <div>
+        <span class="tag">AI &middot; Email</span>
+        <h3>An AI that reads every reply and gets it to the right person</h3>
+        <p class="stat"><b>Inbox &rarr; Right desk</b><span>No one sorting by hand</span></p>
+        <dl class="pbr">
+          <div><dt>Problem</dt><dd>Agents reply to our automated emails, and every reply landed in one inbox no matter what it was about.</dd></div>
+          <div><dt>Built</dt><dd>AI reads each reply, works out what it's about, and forwards it to the right department for a person to answer.</dd></div>
+          <div><dt>Result</dt><dd><b>Fewer support tickets and faster answers.</b></dd></div>
+        </dl>
+        <p class="same"><b>Same idea for you:</b> Quotes, billing questions, and complaints each go to the right person the minute they arrive.</p>
+        <div class="chips"><span>AI classification</span><span>Zapier</span><span>Gmail</span></div>
+        <a class="more-l" href="/ai-consultant#see">See more AI I use &rarr;</a>
+        </div>
+        <div class="frame"><div class="bar"><span></span><span></span><span></span><em class="bar-note">Sample data</em><button type="button" class="replay" aria-label="Replay demo" title="Replay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 3v5h5"/></svg></button></div><div class="aid" aria-hidden="true"><div class="mail s" style="--k:#2457c5"><span>How do I reset my login?<small>AI read: Password help</small></span><span class="to">Tech</span></div><div class="mail s" style="--k:#0f766e"><span>Is my paperwork complete?<small>AI read: File question</small></span><span class="to">Processing</span></div><div class="mail s" style="--k:#c2410c"><span>Can I get new yard signs?<small>AI read: Print request</small></span><span class="to">Marketing</span></div><div class="mail s" style="--k:#9f1239"><span>Question about my contract<small>AI read: Legal question</small></span><span class="to">Legal</span></div></div></div>
+      </article>
       <article data-c="dash" class="pc featured row reveal">
         <div>
         <span class="tag">Reporting &middot; Dashboard</span>
@@ -1463,6 +1492,7 @@
         <li><b>Fixed quote</b><span>You know the cost before I start</span></li>
         <li><b>Build and hand off</b><span>Documented so your team can run it</span></li>
       </ol>
+      <p class="from">Automations start at $300, websites at $550, and monthly website care at $250.</p>
       <p class="reply">You'll hear from me within 24 hours. If I can't help, I'll tell you why.</p>
       <p class="addr">Or email me directly: <span>jared.harper16@gmail.com</span></p>
       <div class="cta">
@@ -1998,6 +2028,19 @@
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       b.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     });
+  });
+})();
+</script>
+<script>
+(function () {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  document.querySelectorAll('.aid').forEach(function (box) {
+    var k = [].slice.call(box.children), n = 0, timer = null;
+    box.classList.add('anim');
+    function step() { if (n < k.length) k[n++].classList.add('on'); else if (n++ > k.length + 4) restart(); }
+    function restart() { k.forEach(function (e) { e.classList.remove('on'); }); n = 0; }
+    new IntersectionObserver(function (es) { clearInterval(timer); if (es[es.length - 1].isIntersecting) { step(); timer = setInterval(step, 1200); } }, { threshold: .25 }).observe(box);
+    var btn = box.parentNode.querySelector('.replay'); if (btn) btn.addEventListener('click', function () { restart(); step(); });
   });
 })();
 </script>
