@@ -5,6 +5,18 @@
       "destination": "/jared-portfolio.html"
     },
     {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/work",
+      "destination": "/work.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
       "source": "/websites",
       "destination": "/websites.html"
     },
